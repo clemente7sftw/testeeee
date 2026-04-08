@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2026/04/08 13:56:59.000.409,=C:\Users\gabriel\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/04/08 13:57:14.000.236,C:\Users\gabriel\Documents\Embarcadero\Studio\Projects\Unit1.pas=C:\Users\gabriel\Documents\Teste\uMain.pas</Transaction>
+    <Transaction>2026/04/08 13:57:14.000.236,C:\Users\gabriel\Documents\Embarcadero\Studio\Projects\Unit1.dfm=C:\Users\gabriel\Documents\Teste\uMain.dfm</Transaction>
+    <Transaction>2026/04/08 13:57:20.000.587,C:\Users\gabriel\Documents\Embarcadero\Studio\Projects\Project1.dproj=C:\Users\gabriel\Documents\Teste\Tarefa1.dproj</Transaction>
+    <Transaction>2026/04/08 13:57:45.000.665,=C:\Users\gabriel\Documents\Teste\Unit1.pas</Transaction>
+    <Transaction>2026/04/08 14:01:26.000.069,C:\Users\gabriel\Documents\Teste\Unit1.pas=C:\Users\gabriel\Documents\Teste\uDepartamento.pas</Transaction>
+    <Transaction>2026/04/08 14:02:36.000.033,=C:\Users\gabriel\Documents\Teste\Unit1.pas</Transaction>
+    <Transaction>2026/04/08 14:02:46.000.164,C:\Users\gabriel\Documents\Teste\Unit1.pas=C:\Users\gabriel\Documents\Teste\uFuncionario.pas</Transaction>
+  </Transactions>
+</BorlandProject>

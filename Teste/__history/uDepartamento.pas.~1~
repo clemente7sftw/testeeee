@@ -1,0 +1,14 @@
+unit uDepartamento;
+
+interface
+  type
+   TDepartamento = class;
+
+   private
+
+   public
+
+
+implementation
+
+end.

@@ -1,0 +1,27 @@
+unit uDepartamento;
+
+interface
+  type
+   TDepartamento = class
+
+   private
+    Fcodigo: integer;
+    procedure Setcodigo(const Value: integer);
+
+   public
+   property codigo : integer read Fcodigo write Setcodigo;
+
+   end;
+
+
+
+implementation
+
+{ TDepartamento }
+
+procedure TDepartamento.Setcodigo(const Value: integer);
+begin
+  Fcodigo := Value;
+end;
+
+end.
